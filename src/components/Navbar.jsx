@@ -34,7 +34,7 @@ const Navbar = () => {
         {/* Left Side: Logo/Name */}
         <div className="flex items-center">
           <a href="#" className="text-white text-2xl font-black tracking-tight">
-            Leeshark<span className="text-red-500">.</span>
+            Anoop M G<span className="text-red-500">.</span>
           </a>
         </div>
 
@@ -59,7 +59,7 @@ const Navbar = () => {
             href="#contact" 
             className="px-6 py-2.5 rounded-full bg-white/10 border border-white/20 text-white font-semibold hover:bg-white/20 hover:shadow-[0_0_15px_rgba(255,255,255,0.2)] transition-all duration-300 backdrop-blur-md"
           >
-            Hire Me
+            Let's Connect
           </a>
         </div>
 
@@ -103,7 +103,7 @@ const Navbar = () => {
                onClick={() => setIsOpen(false)} 
                className="inline-block px-6 py-3 rounded-full bg-white text-[#ff2a2a] font-black hover:bg-black hover:text-white transition-colors w-full text-center shadow-lg"
              >
-               Hire Me
+               Let's Connect
              </a>
           </div>
         </div>

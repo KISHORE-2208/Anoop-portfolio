@@ -55,7 +55,7 @@ const Hero = () => {
             data-aos="fade-up"
             className="text-white text-3xl md:text-5xl font-bold mb-4 tracking-tight"
           >
-            Hi, I’m a <br /> <span className="text-transparent [-webkit-text-stroke:1.5px_black]">Full Stack Developer</span>
+            Hi, I’m a <br /> <span className="text-transparent [-webkit-text-stroke:1.5px_black]">Digital Marketing Strategist & AI Engineer</span>
           </h1>
 
           {/* Subheading */}
@@ -64,7 +64,7 @@ const Hero = () => {
             data-aos-delay="200"
             className="text-white text-sm md:text-lg font-semibold mb-8 max-w-md drop-shadow-md"
           >
-            I build fast, scalable and modern web applications using React, Node.js and Tailwind CSS.
+            Blending Digital Marketing with AI to create smart strategies, automate workflows, and drive measurable growth.
           </p>
 
           {/* Buttons */}
